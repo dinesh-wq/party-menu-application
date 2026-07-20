@@ -52,23 +52,20 @@ const SavedRecipes = () => {
             </nav>
         )
     }
+    
 
-    const emptySavedRecipes = () => {
-        return (
-            <div>
-                <p>No saved recipes yet.</p>
-            </div>
-        )
-    }
+    
 
     return (
         <div className="saved-recipes-main-container">
             <Header />
-            <ul className="saved-recipes-container">
+            {savedRecipes.length === 0? <p>No saved recipes yet.</p>: (
+                <ul className="saved-recipes-container">
                 {
                     savedRecipes.map(recipe => <SavedRecipe key={recipe.id} recipe={recipe} removeRecipe={removeRecipe} />)
                 }
             </ul>
+            )}
         </div>
     )
 }
