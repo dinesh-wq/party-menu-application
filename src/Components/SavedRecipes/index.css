@@ -1,0 +1,41 @@
+.saved-recipes-main-container {
+    background-color: #000000;
+    height: 100vh;
+    overflow: auto;
+    color: #ffffff;
+    padding: 50px;
+}
+.saved-recipes-header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.saved-recipes-description-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.menu-button {
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #000000;
+    color: #ffffff;
+    border: solid #ffffff;
+}
+.saved-recipes-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.saved-recipes-description-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.browseMenuText {
+    color: orange;
+    text-decoration: none;
+}

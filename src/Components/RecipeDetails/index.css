@@ -1,0 +1,124 @@
+.recipe-not-found {
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ff0000;
+}
+.recipe-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+    margin-bottom: 50px;
+}
+.recipe-details-page {
+    height: 100vh;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 50px;
+}
+.back-to-menu-button {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    cursor: pointer;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 8px;
+    border-radius: 8px;
+    border: solid;
+}
+.recipes-buttons {
+    display: flex;
+    gap: 20px;
+}
+.saved-recipes-button {
+    cursor: pointer;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 8px;
+    border-radius: 8px;
+    border: solid;
+}
+.saved-button {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    cursor: pointer;
+    background-color: #000000;
+    color: green;
+    padding: 8px;
+    border-radius: 8px;
+    border: solid;
+}
+.not-saved-button {
+    cursor: pointer;
+    background-color: orange;
+    color: #ffffff;
+    padding: 8px;
+    border-radius: 8px;
+    border: solid;
+}
+.food-details-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin: 20px;
+}
+.food-image {
+    height: 250px;
+    width: 250px;
+    border-radius: 15px;
+}
+.food-description {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+.food-type {
+    display: flex;
+    gap: 10px;
+}
+.category-text {
+    color: red;
+    background-color: rgb(238, 175, 175);
+    padding: 5px;
+    border-radius: 5px;
+}
+.veg-text {
+    color: green;
+    background-color: rgb(202, 230, 202);
+    padding: 5px;
+    border-radius: 5px;
+}
+.non-veg-text {
+    color: red;
+    background-color: rgb(238, 175, 175);
+    padding: 5px;
+    border-radius: 5px;
+}
+.ingredients-container {
+    background-color: #1B1A23;
+    border-radius: 10px;
+    padding: 20px;
+}
+.ingredient-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+    padding: 10px;
+    border-radius: 10px;
+    color: #ffffff;
+}
+.all-ingredients-container {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    gap: 10px;
+    margin-bottom: 50px;
+}
